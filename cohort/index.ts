@@ -6,7 +6,7 @@ interface CohortMember {
 }
 
 const member: CohortMember = {
-  name: "BISIMWA CIZA",
+  name: "thomas obang marcello",
   location: "Nairobi, Kenya",
   goals: [
     "Become a full-stack software engineer",
